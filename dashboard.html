@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body onload="fetchInfo()">
+    <!-- <div class="container-fluid col-lg-5 col-md-8 col-10 mt-lg-5 mt-4 shadow round-4 p-lg-5 p-4"> -->
+        <h1 class="text center my-2 ">My Dashboard</h1>
+        <!-- <div id="show"></div> -->
+
+        <div class="container-fluid">
+        <input type="text" class="form-control shadow-black my-3" style="width: 50%;">
+        <input type="text" class="form-control shadow-none my-3"style="width: 50%;">
+
+        <button onclick="selectBtn()" class="btn btn-warning" style="width: 20%;">Select</button>
+        </div>
+
+        <button onclick="signOut()" class="btn btn-danger" style="margin-top: 20px;">Sign out</button>
+    </div>
+    
+</body>
+<script src="dashboard.js"></script>
+</html>
